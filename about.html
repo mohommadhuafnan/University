@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>South Eastern University of Sri Lanka</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+</head>
+
+<body>
+  <!-- Header -->
+  <section class="sub-header">
+    <nav class="nav">
+      <a href="index.html">
+        <img src="./image/Logo.png" alt="SEUSL Logo"/>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="course.html">COURSE</a></li>
+          <li><a href="blog.html">BLOG</a></li>
+          <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <h1>About Us</h1>
+  </section>
+
+  <!-- About us Content -->
+   <section class="about-us">
+  <div class="row">
+    
+    <!-- Left side: Text -->
+    <div class="about-col">
+      <h1>We are the world's largest university</h1>
+      <p>We are the world's largest university, committed to delivering exceptional education and fostering innovation on a global scale.
+         Our diverse community spans multiple continents, embracing students and scholars from all backgrounds. With a rich history of academic <br><br>
+         excellence and groundbreaking research, we provide opportunities that empower individuals to achieve their fullest potential. Dedicated to 
+         inclusivity and forward-thinking, we prepare future leaders to address the world’s most pressing challenges with knowledge, creativity, and integrity. 
+        </p>
+      <a href="" class="hero_btn red-btn">EXPLORE NOW</a>
+    </div>
+
+    <!-- Right side: Image -->
+    <div class="about-col">
+      <img src="./image/About2.jpg" alt="About image">
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer -->
+  <footer class="footer" id="footer-contact">
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>Contact Us</h3>
+        <p><i class="fa fa-phone"></i> +94 71 123 4567</p>
+        <p><i class="fa fa-envelope"></i> info@university.lk</p>
+        <p><i class="fa fa-map-marker"></i> South Eastern University, Oluvil, Sri Lanka</p>
+      </div>
+
+      <div class="footer-social">
+        <h3>Connect With Us</h3>
+        <a href="https://wa.me/94711234567" target="_blank"><i class="fa fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://facebook.com/universitypage" target="_blank"><i class="fa fa-facebook"></i> Facebook</a>
+      </div>
+
+      <div class="footer-menu">
+        <h3>Quick Links</h3>
+        <a href="#home"><i class="fa fa-home"></i> Home</a>
+        <a href="#courses"><i class="fa fa-book"></i> Courses</a>
+        <a href="#facilities"><i class="fa fa-building"></i> Facilities</a>
+        <a href="#contact"><i class="fa fa-envelope"></i> Contact</a>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 South Eastern University of Sri Lanka. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for Toggle Menu -->
+  <script>
+    const navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+      navLinks.style.right = "0";
+      document.body.style.overflow = "hidden"; // Prevent scroll
+    }
+
+    function hideMenu() {
+      navLinks.style.right = "-200px";
+      document.body.style.overflow = "auto"; // Restore scroll
+    }
+  </script>
+</body>
+</html>
